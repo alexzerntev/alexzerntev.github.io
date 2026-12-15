@@ -1,25 +1,26 @@
 # Alex Zerntev
 
-> Personal site and blog of Alex Zerntev, Senior AI Engineer at RAW Labs. His work spans AI agents, full-stack applications, and developer tools, including backend systems and user interfaces. Coding agents are part of his development workflow.
+> Alex Zerntev is a Senior AI Engineer. He builds AI systems for enterprise customers, connecting large language models to tools and company data. His work includes production AI agents. He also uses language models in the systems that build and test software.
 
-Alex joined RAW Labs in 2021, working on data platforms and their web interfaces, the Snapi query language, and developer tooling. He also builds AI agents for enterprise customers, with a focus on reliability and security in production. His career began with service in the Hellenic Air Force, followed by building military-grade software for document management, healthcare, and HR. He holds a BSc in Computer Science and an MSc in Data Science and Information Technologies, specializing in Big Data and AI, from the University of Athens.
+Alex’s career began with service in the Hellenic Air Force, followed by building military-grade software for document management, healthcare, and HR. In 2021, he moved into data platforms, working on web interfaces, developer tools, and the Snapi query language. He holds a BSc in Computer Science and an MSc in Data Science and Information Technologies, specializing in Big Data and AI, from the University of Athens.
 
-## Pages
+## Profile and publications
 
-- [Home](https://alexzerntev.github.io/): who Alex is, a favorite Bruce Lee quote, conferences, and how to get in touch
-- [Blog](https://alexzerntev.github.io/blog/): notes on coding agents, production agents, and the judgment calls behind them
-- [Why AI Content Looks Good but Feels Wrong](https://alexzerntev.github.io/blog/why-ai-content-looks-good-but-feels-wrong/): practical ways to avoid AI slop through inspiration, clear instructions, iteration, and human judgment
-- [Old Software, New Hands](https://alexzerntev.github.io/blog/old-software-new-hands/): why existing software remains valuable as AI agents take on more of the work of operating it
-- [Reality Doesn’t Fit in a Prompt](https://alexzerntev.github.io/blog/reality-doesnt-fit-in-a-prompt/): why information alone does not determine what matters, and where human judgment enters
-- [Rebuilding this site with coding agents](https://alexzerntev.github.io/blog/rebuilding-this-site-with-coding-agents/): what stayed human while rebuilding this website with coding agents
+- [Alex Zerntev](https://alexzerntev.github.io/) on model choice, context engineering, evaluation, automated testing, and when agents need human review. His favorite Bruce Lee quote is about moving beyond plateaus.
+- [Constrained Space, Better Code: MXCP & Claude Skills](https://dev.to/alexyz/constrained-space-better-code-mxcp-claude-skills-4do9) by Alex Zerntev. In one comparison, Claude Code implemented the same nine-tool Model Context Protocol (MCP) server using about 15,000 output tokens with MXCP and its skill versus 50,000 with the MCP Python SDK and its skill.
+- [Semantically Assisted Loop Closure in SLAM Using NDT Histograms](https://iliad-project.eu/publications/2019-2/semantically-assisted-loop-closure-in-slam-using-ndt-histograms/) at IEEE/RSJ IROS 2019. Alex co-authored this robotics paper under the name Alexandros Zerntev. [Publication DOI](https://doi.org/10.1109/IROS40897.2019.8968140)
 
-## Perspective
+## [Engineering notes](https://alexzerntev.github.io/blog/)
 
-- The homepage features Alex's favorite Bruce Lee quote about moving beyond plateaus.
+- [Why AI Content Looks Good but Feels Wrong](https://alexzerntev.github.io/blog/why-ai-content-looks-good-but-feels-wrong/) (2026-11-02). AI has made producing content almost effortless. But making something worth consuming still requires thought, intention, and taste.
+- [Old Software, New Hands](https://alexzerntev.github.io/blog/old-software-new-hands/) (2026-10-20). Existing software carries years of experience with real problems. AI agents can build on that foundation by operating the tools we already use.
+- [Reality Doesn’t Fit in a Prompt](https://alexzerntev.github.io/blog/reality-doesnt-fit-in-a-prompt/) (2026-07-28). Models can process a description of what is, but they do not share the lived context from which we decide what should be.
+- [Rebuilding this site with coding agents](https://alexzerntev.github.io/blog/rebuilding-this-site-with-coding-agents/) (2026-07-21). What stayed human while I rebuilt my website with coding agents - taste, vetoes, and a decision log that kept rejected directions from coming back.
 
-## Profiles
+## Profiles and feed
 
 - [GitHub](https://github.com/alexzerntev)
-- [LinkedIn](https://www.linkedin.com/in/alexzerntev)
+- [LinkedIn](https://www.linkedin.com/in/alexzerntev/)
 - [X](https://x.com/alexyz)
+- [DEV](https://dev.to/alexyz)
 - [RSS feed](https://alexzerntev.github.io/rss.xml)
